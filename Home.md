@@ -1,4 +1,4 @@
-Welcome to the DIYIOT wiki!
+## Welcome to the DIYIOT wiki!
 
 ### [PCB Design and Production](pcb_design_and_production)
 ### [Board Firmware](board_firmware)
