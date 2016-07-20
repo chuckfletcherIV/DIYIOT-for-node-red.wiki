@@ -8,4 +8,4 @@ You can ssh into the server using the username and password: pi/raspberry. Feel 
 
 Sensor and Actuator boards come pre programmed for specific functions and send their data to the Node-red server via a protocol called MQTT.
 
-The boards and code are open source. You can find both here: TBD
+The boards and code are open source. You can find both here: https://github.com/chuckfletcherIV/DIYIOT
